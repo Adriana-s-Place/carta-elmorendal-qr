@@ -1,0 +1,63 @@
+[
+    {
+      "section": "Bebidas",
+      "items": [
+        {
+          "name": "Café",
+          "description": "Solo, cortado o con leche",
+          "price": 2.5
+        },
+        {
+          "name": "Infusiones",
+          "description": "",
+          "price": 2.5
+        },
+        {
+          "name": "Agua sin gas (1L)",
+          "price": 3.0
+        },
+        {
+          "name": "Agua con gas (0.5L)",
+          "price": 2.5
+        },
+        {
+          "name": "Refrescos",
+          "description": "Coca-Cola, Kas naranja, Kas limón",
+          "price": 3.0
+        },
+        {
+          "name": "Zumo de naranja natural",
+          "price": 3.0
+        },
+        {
+          "name": "Cerveza San Miguel",
+          "price": 2.5
+        },
+        {
+          "name": "Cerveza Alhambra",
+          "price": 3.0
+        },
+        {
+          "name": "Copa de vino",
+          "description": "",
+          "price": 3.0
+        },
+        {
+          "name": "Gin tonic",
+          "description": "",
+          "price": 7.0
+        },
+        {
+          "name": "Gin tonic especial",
+          "description": "",
+          "price": 10.0
+        },
+        {
+          "name": "Chupitos",
+          "description": "",
+          "price": 3.0
+        }
+      ]
+    }
+  ]
+  

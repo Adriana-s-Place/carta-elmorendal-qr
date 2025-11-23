@@ -1,0 +1,107 @@
+[
+    {
+      "section": "Entrantes",
+      "items": [
+        {
+          "name": "Terrina de queso trufado",
+          "description": "Con salsa de moscatel y piñones asados",
+          "price": 12.0,
+          "allergens": [""]
+        },
+        {
+          "name": "Mousse de foie",
+          "description": "Con reducción de oporto y pasas",
+          "price": 12.0,
+          "allergens": [""]
+        },
+        {
+          "name": "Croquetas de foie y hongos",
+          "description": "",
+          "price": 10.0,
+          "allergens": [""]
+        },
+        {
+          "name": "Embutidos de la tierra",
+          "description": "",
+          "price": 12.0,
+          "allergens": [""]
+        },
+        {
+          "name": "Ensalada mixta",
+          "description": "",
+          "price": 12.0,
+          "allergens": [""]
+        },
+        {
+          "name": "Ensalada de ventresca",
+          "description": "",
+          "price": 14.0,
+          "allergens": [""]
+        }
+      ]
+    },
+    {
+      "section": "Carnes",
+      "items": [
+        {
+          "name": "Entrecot de ternera",
+          "description": "Con pimientos y patatas fritas",
+          "price": 18.0,
+          "allergens": [""]
+        },
+        {
+          "name": "Chuletillas de cordero",
+          "description": "Con patatas fritas",
+          "price": 20.0,
+          "allergens": [""]
+        },
+        {
+          "name": "Cabrito frito",
+          "description": "Con pimientos de padrón y patatas fritas",
+          "price": 18.0,
+          "allergens": [""]
+        },
+        {
+          "name": "Huevos de corral",
+          "description": "Con jamón y patatas",
+          "price": 14.0,
+          "allergens": [""]
+        }
+      ]
+    },
+    {
+      "section": "Pescados",
+      "items": [
+        {
+          "name": "Bacalao",
+          "description": "Con salsa vizcaína",
+          "price": 16.0,
+          "allergens": [""]
+        },
+        {
+          "name": "Chipirones a la plancha",
+          "description": "",
+          "price": 16.0,
+          "allergens": [""]
+        }
+      ]
+    },
+    {
+      "section": "Postres",
+      "items": [
+        {
+          "name": "Bizcocho de chocolate",
+          "description": "Con helado",
+          "price": 6.0,
+          "allergens": [""]
+        },
+        {
+          "name": "Tarta de queso",
+          "description": "",
+          "price": 6.0,
+          "allergens": [""]
+        }
+      ]
+    }
+  ]
+  
